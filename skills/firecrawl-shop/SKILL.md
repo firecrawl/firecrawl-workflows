@@ -27,6 +27,14 @@ Ask at most 1-3 concise questions only if blocked, such as the product, hard bud
 
 Use Firecrawl search and scrape to compare reviews, product pages, specifications, pricing, Reddit/forums, and trusted review sites. Use Firecrawl browser for shopping-site navigation and cart actions when authorized.
 
+## Exact-product requests
+
+When the user gives a GTIN (EAN or UPC), a retailer SKU, or a manufacturer model number and wants that exact item:
+
+1. Search for the identifier as supplied. If shopping results do not contain a verified candidate, use Firecrawl search for the quoted identifier with the brand or product type and the destination country; use any retailer URL the user supplied directly.
+2. Scrape the retailer listing. Verify the identifier belongs to the advertised variant in its product details or structured product data, not a search snippet, a related item or a different size, color, or pack. A retailer SKU is only evidence at the retailer that issued it.
+3. Report identity, stock, and delivery separately, with the retailer URL. A verified but sold-out listing is still an identity match; if stock or destination delivery is unclear, say it is unverified. If no listing establishes identity, say "No verified exact match" and show alternatives only if asked.
+
 ## Process
 
 1. Research product options across multiple sources.
